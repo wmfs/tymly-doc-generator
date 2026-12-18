@@ -1,3 +1,17 @@
+## [1.36.0](https://github.com/wmfs/tymly-doc-generator/compare/v1.35.0...v1.36.0) (2026-12-18)
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update dependency cz-conventional-changelog to v6 ([#324](https://github.com/wmfs/tymly-doc-generator/issues/324)) ([40dc48c](https://github.com/wmfs/tymly-doc-generator/commit/40dc48ce17f315087ba5db2af03cf24103418792))
+* **deps-dev:** update dependency semantic-release to v26 ([#325](https://github.com/wmfs/tymly-doc-generator/issues/325)) ([23fd0e5](https://github.com/wmfs/tymly-doc-generator/commit/23fd0e50c5333cd217bc63241194e0af9d15a269))
+* **deps-dev:** update devdependencies (non-major) ([#326](https://github.com/wmfs/tymly-doc-generator/issues/326)) ([622ab79](https://github.com/wmfs/tymly-doc-generator/commit/622ab79d5b8242b36614ff1b60331bf12311c9ec))
+* **deps:** update dependency @wmfs/tymly-gatherer to v1.76.0 ([#328](https://github.com/wmfs/tymly-doc-generator/issues/328)) ([b61bea6](https://github.com/wmfs/tymly-doc-generator/commit/b61bea683df636c2300ca8f5847c248d90af9108))
+
+### CICD Configuration Changes :construction_worker:
+
+* add tymly-ci commit check [sc-34622] ([97d8659](https://github.com/wmfs/tymly-doc-generator/commit/97d86599e9f3555e3125a75d67673661c5eee68e))
+* use wmfs/tymly-ci@1 [sc-34622] ([#323](https://github.com/wmfs/tymly-doc-generator/issues/323)) ([ebe11c7](https://github.com/wmfs/tymly-doc-generator/commit/ebe11c7292b545dd9a875e763e76c01b0b17dfc0))
+
 ## [1.35.0](https://github.com/wmfs/tymly-doc-generator/compare/v1.34.1...v1.35.0) (2026-11-18)
 
 ### Build system dependencies :hammer:
