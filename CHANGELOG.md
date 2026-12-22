@@ -1,3 +1,9 @@
+## [1.38.0](https://github.com/wmfs/tymly-doc-generator/compare/v1.37.0...v1.38.0) (2026-12-22)
+
+### Build system dependencies :hammer:
+
+* **deps:** update dependency @wmfs/tymly-gatherer to v1.79.0 ([#331](https://github.com/wmfs/tymly-doc-generator/issues/331)) ([a4fd8d2](https://github.com/wmfs/tymly-doc-generator/commit/a4fd8d26c7b1de8af15fd47ee65f6a1c7f5c02ab))
+
 ## [1.37.0](https://github.com/wmfs/tymly-doc-generator/compare/v1.36.0...v1.37.0) (2026-12-21)
 
 ### Build system dependencies :hammer:
